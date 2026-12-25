@@ -1,0 +1,7 @@
+.container{max-width:400px;margin:40px auto;padding:25px;background:white;border-radius:15px;box-shadow:0 4px 20px rgba(0,0,0,0.1);font-family:Arial;text-align:left}
+body{background:#e8f5e9;margin:0}
+select,input{width:100%;padding:10px;margin:5px 0 15px;border-radius:8px;border:1px solid #ccc;box-sizing:border-box;background:white;color:black}
+label{color:black}
+button{width:100%;padding:12px;background:#2e7d32;color:white;border:none;border-radius:8px;font-size:16px;cursor:pointer}
+h1{text-align:center;color:#2e7d32;font-size:24px}
+h2{text-align:center;color:#1b5e20}
